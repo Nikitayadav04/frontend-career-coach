@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SENSAI – Career Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="logo">
+        <span class="logo-mark">S</span>
+        <span class="logo-text">ENSAI</span>
+        <span class="logo-sub">AI Career Coach</span>
+    </div>
+    <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="careers.html" class="nav-link">Career Paths</a>
+        <a href="resume-builder.html" class="nav-link">CV & Resume</a>
+        <a href="learning.html" class="nav-link">Learning Hub</a>
+        <a href="quiz.html" class="nav-link active">Quiz</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-link nav-cta">Sign Up</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle">☰</button>
+</header>
+
+<main>
+    <section class="section">
+        <div class="section-header">
+            <h2>Career Fit Quiz – Software Developer</h2>
+            <p>
+                Answer a few quick questions to check if Software Development matches
+                your interests and strengths.
+            </p>
+        </div>
+
+        <form id="quizForm" class="quiz-form">
+            <div class="quiz-question">
+                <h3>1. How do you feel about solving logical problems?</h3>
+                <label><input type="radio" name="q1" value="2"> I enjoy it a lot and do it regularly.</label>
+                <label><input type="radio" name="q1" value="1"> I like it sometimes.</label>
+                <label><input type="radio" name="q1" value="0"> I avoid it if possible.</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>2. Would you be okay spending hours debugging code?</h3>
+                <label><input type="radio" name="q2" value="2"> Yes, it sounds interesting.</label>
+                <label><input type="radio" name="q2" value="1"> Maybe, if needed.</label>
+                <label><input type="radio" name="q2" value="0"> No, it sounds frustrating.</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>3. How comfortable are you with learning new technologies frequently?</h3>
+                <label><input type="radio" name="q3" value="2"> I love it!</label>
+                <label><input type="radio" name="q3" value="1"> I can manage.</label>
+                <label><input type="radio" name="q3" value="0"> I prefer stable routines.</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>4. Which activity sounds more exciting?</h3>
+                <label><input type="radio" name="q4" value="2"> Building a real-time chat app from scratch.</label>
+                <label><input type="radio" name="q4" value="1"> Analyzing reports and preparing presentations.</label>
+                <label><input type="radio" name="q4" value="0"> Managing events and coordinating people.</label>
+            </div>
+
+            <div class="quiz-question">
+                <h3>5. How do you feel about math and logical reasoning?</h3>
+                <label><input type="radio" name="q5" value="2"> I’m strong & confident.</label>
+                <label><input type="radio" name="q5" value="1"> I’m average but okay.</label>
+                <label><input type="radio" name="q5" value="0"> I struggle with it.</label>
+            </div>
+
+            <button type="submit" class="btn primary full">Submit Quiz</button>
+        </form>
+
+        <div id="quizResult" class="quiz-result hidden"></div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-bottom">
+        <span>© 2025 SENSAI – Career Quiz</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

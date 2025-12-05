@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SENSAI – CV & Resume Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="logo">
+        <span class="logo-mark">S</span>
+        <span class="logo-text">ENSAI</span>
+        <span class="logo-sub">AI Career Coach</span>
+    </div>
+    <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="careers.html" class="nav-link">Career Paths</a>
+        <a href="resume-builder.html" class="nav-link active">CV & Resume</a>
+        <a href="learning.html" class="nav-link">Learning Hub</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-link nav-cta">Sign Up</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle">☰</button>
+</header>
+
+<main>
+    <section class="section">
+        <div class="section-header">
+            <h2>Smart CV & Resume Generator</h2>
+            <p>
+                Fill your details and SENSAI will generate a clean, ATS-friendly
+                resume layout that you can copy or export as text.
+            </p>
+        </div>
+
+        <div class="resume-layout">
+            <form id="resumeForm" class="resume-form">
+                <h3>Step 1: Basic Information</h3>
+                <div class="form-group two-col">
+                    <div>
+                        <label for="resName">Full Name</label>
+                        <input type="text" id="resName" placeholder="Nikita Yadav" required>
+                    </div>
+                    <div>
+                        <label for="resTitle">Target Role</label>
+                        <input type="text" id="resTitle" placeholder="Software Developer">
+                    </div>
+                </div>
+
+                <div class="form-group two-col">
+                    <div>
+                        <label for="resEmail">Email</label>
+                        <input type="email" id="resEmail" placeholder="you@example.com">
+                    </div>
+                    <div>
+                        <label for="resPhone">Phone</label>
+                        <input type="text" id="resPhone" placeholder="+91 00000 00000">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="resSummary">Professional Summary</label>
+                    <textarea id="resSummary" rows="3"
+                        placeholder="Enthusiastic final year IT student with strong problem-solving skills and hands-on experience in MERN stack and real-time applications."></textarea>
+                </div>
+
+                <h3>Step 2: Skills</h3>
+                <div class="form-group">
+                    <label for="resSkills">Key Skills (comma separated)</label>
+                    <input type="text" id="resSkills"
+                        placeholder="C++, JavaScript, React, Node.js, MongoDB, DSA">
+                </div>
+
+                <h3>Step 3: Projects</h3>
+                <div class="form-group">
+                    <label for="resProjects">Projects (each line = one project)</label>
+                    <textarea id="resProjects" rows="4"
+                        placeholder="Chatty – Real-time chat app using MERN & Socket.IO&#10;IPO Web Application – MERN based IPO analysis platform"></textarea>
+                </div>
+
+                <h3>Step 4: Education</h3>
+                <div class="form-group">
+                    <label for="resEducation">Education</label>
+                    <textarea id="resEducation" rows="3"
+                        placeholder="B.Tech in Information Technology, KNIT Sultanpur (2022–2026), CGPA: 9.27"></textarea>
+                </div>
+
+                <button type="button" id="generateResume" class="btn primary full">
+                    Generate Resume Preview
+                </button>
+            </form>
+
+            <div class="resume-preview-wrapper">
+                <h3>Live Resume Preview</h3>
+                <div id="resumePreview" class="resume-preview">
+                    <p class="muted">Fill the form and click “Generate Resume Preview”.</p>
+                </div>
+                <button id="copyResume" class="btn ghost full">
+                    Copy Resume as Text
+                </button>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-bottom">
+        <span>© 2025 SENSAI – Resume Builder</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

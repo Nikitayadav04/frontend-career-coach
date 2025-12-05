@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SENSAI – Career Paths Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="main-header">
+    <div class="logo">
+        <span class="logo-mark">S</span>
+        <span class="logo-text">ENSAI</span>
+        <span class="logo-sub">AI Career Coach</span>
+    </div>
+    <nav class="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="careers.html" class="nav-link active">Career Paths</a>
+        <a href="resume-builder.html" class="nav-link">CV & Resume</a>
+        <a href="learning.html" class="nav-link">Learning Hub</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="signup.html" class="nav-link nav-cta">Sign Up</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle">☰</button>
+</header>
+
+<main>
+    <section class="section">
+        <div class="section-header">
+            <h2>Career Path Library</h2>
+            <p>
+                Explore detailed explanations of different roles, what they actually do,
+                required skills, tools, roadmap, and growth potential.
+            </p>
+        </div>
+
+        <div class="careers-filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="tech">Tech & Engineering</button>
+            <button class="filter-btn" data-filter="analysis">Analysis & Business</button>
+            <button class="filter-btn" data-filter="creative">Creative & Emerging</button>
+        </div>
+
+        <div class="cards-grid careers-grid">
+            <!-- 1 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/software-dev.jpg" alt="Software Developer">
+                <h3>Software Developer</h3>
+                <p>
+                    Builds and maintains software applications, web platforms, and tools
+                    using languages like C++, Java, Python, and JavaScript.
+                </p>
+                <ul class="career-list">
+                    <li><strong>Core skills:</strong> DSA, OOP, problem-solving</li>
+                    <li><strong>Tools:</strong> Git, VS Code, CI/CD</li>
+                    <li><strong>Growth:</strong> SDE I → SDE II → Senior Engineer → Architect</li>
+                </ul>
+            </article>
+
+            <!-- 2 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/web-dev.jpg" alt="Web Developer">
+                <h3>Web Developer</h3>
+                <p>
+                    Focuses on building responsive websites and web apps using HTML, CSS,
+                    JavaScript, and modern frameworks like React.
+                </p>
+                <ul class="career-list">
+                    <li>Front-end, back-end, or full-stack tracks</li>
+                    <li>Works closely with designers & product teams</li>
+                </ul>
+            </article>
+
+            <!-- 3 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/mobile-dev.jpg" alt="Mobile App Developer">
+                <h3>Mobile App Developer</h3>
+                <p>
+                    Designs native or cross-platform mobile apps for Android and iOS
+                    using Kotlin, Swift, Flutter, or React Native.
+                </p>
+            </article>
+
+            <!-- 4 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/data-scientist.jpg" alt="Data Scientist">
+                <h3>Data Scientist</h3>
+                <p>
+                    Uses statistics, machine learning, and programming to extract insights
+                    and build predictive models from data.
+                </p>
+                <ul class="career-list">
+                    <li>Python, Pandas, NumPy, scikit-learn</li>
+                    <li>Projects: churn prediction, recommendation systems</li>
+                </ul>
+            </article>
+
+            <!-- 5 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/ml-engineer.jpg" alt="Machine Learning Engineer">
+                <h3>Machine Learning Engineer</h3>
+                <p>
+                    Productionizes ML models, optimizes performance, and integrates them
+                    into scalable systems.
+                </p>
+            </article>
+
+            <!-- 6 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/ai-researcher.jpg" alt="AI Researcher">
+                <h3>AI Researcher</h3>
+                <p>
+                    Works on cutting-edge AI algorithms, publishes research papers,
+                    and contributes to new models and architectures.
+                </p>
+            </article>
+
+            <!-- 7 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/cloud-devops.jpg" alt="Cloud & DevOps Engineer">
+                <h3>Cloud & DevOps Engineer</h3>
+                <p>
+                    Designs cloud infrastructure and automates deployment pipelines
+                    using AWS, Azure, GCP, Docker, Kubernetes.
+                </p>
+            </article>
+
+            <!-- 8 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/cybersecurity.jpg" alt="Cybersecurity Analyst">
+                <h3>Cybersecurity Analyst</h3>
+                <p>
+                    Protects systems from attacks, monitors security events, and
+                    conducts vulnerability assessments and penetration tests.
+                </p>
+            </article>
+
+            <!-- 9 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/game-dev.jpg" alt="Game Developer">
+                <h3>Game Developer</h3>
+                <p>
+                    Builds interactive games using engines like Unity and Unreal,
+                    combining programming with creativity.
+                </p>
+            </article>
+
+            <!-- 10 -->
+            <article class="card career-card" data-category="tech">
+                <img src="assets/embedded.jpg" alt="Embedded Systems Engineer">
+                <h3>Embedded Systems Engineer</h3>
+                <p>
+                    Works on low-level programming for hardware devices, IoT products,
+                    automotive systems, and robotics.
+                </p>
+            </article>
+
+            <!-- 11 -->
+            <article class="card career-card" data-category="analysis">
+                <img src="assets/business-analyst.jpg" alt="Business Analyst">
+                <h3>Business Analyst</h3>
+                <p>
+                    Acts as a bridge between business and tech, gathering requirements,
+                    analyzing data, and defining solutions.
+                </p>
+            </article>
+
+            <!-- 12 -->
+            <article class="card career-card" data-category="analysis">
+                <img src="assets/product-manager.jpg" alt="Product Manager">
+                <h3>Product Manager</h3>
+                <p>
+                    Owns the product vision, defines roadmap, prioritizes features, and
+                    works with engineering and design teams.
+                </p>
+            </article>
+
+            <!-- 13 -->
+            <article class="card career-card" data-category="analysis">
+                <img src="assets/data-analyst.jpg" alt="Data Analyst">
+                <h3>Data Analyst</h3>
+                <p>
+                    Cleans, analyzes, and visualizes data to help businesses make
+                    informed decisions.
+                </p>
+            </article>
+
+            <!-- 14 -->
+            <article class="card career-card" data-category="analysis">
+                <img src="assets/fintech.jpg" alt="FinTech / Financial Analyst">
+                <h3>FinTech / Financial Analyst</h3>
+                <p>
+                    Works with financial data, markets, and risk models. Often
+                    collaborates with engineering teams in fintech startups.
+                </p>
+            </article>
+
+            <!-- 15 -->
+            <article class="card career-card" data-category="analysis">
+                <img src="assets/it-support.jpg" alt="IT Support Engineer">
+                <h3>IT Support Engineer</h3>
+                <p>
+                    Handles system installation, troubleshooting, and user support
+                    in organizations of all sizes.
+                </p>
+            </article>
+
+            <!-- 16 -->
+            <article class="card career-card" data-category="creative">
+                <img src="assets/uiux.jpg" alt="UI/UX Designer">
+                <h3>UI/UX Designer</h3>
+                <p>
+                    Designs intuitive interfaces and seamless user experiences for
+                    web and mobile products.
+                </p>
+            </article>
+
+            <!-- 17 -->
+            <article class="card career-card" data-category="creative">
+                <img src="assets/digital-marketing.jpg" alt="Digital Marketer">
+                <h3>Digital Marketer</h3>
+                <p>
+                    Drives user growth using SEO, social media, performance marketing,
+                    and content strategy.
+                </p>
+            </article>
+
+            <!-- 18 -->
+            <article class="card career-card" data-category="creative">
+                <img src="assets/ar-vr.jpg" alt="AR/VR Developer">
+                <h3>AR/VR Developer</h3>
+                <p>
+                    Builds immersive augmented and virtual reality experiences for
+                    gaming, education, and industry.
+                </p>
+            </article>
+
+            <!-- 19 -->
+            <article class="card career-card" data-category="creative">
+                <img src="assets/blockchain.jpg" alt="Blockchain Developer">
+                <h3>Blockchain Developer</h3>
+                <p>
+                    Develops decentralized applications, smart contracts, and
+                    blockchain protocols.
+                </p>
+            </article>
+
+            <!-- 20 -->
+            <article class="card career-card" data-category="creative">
+                <img src="assets/technical-writer.jpg" alt="Technical Writer">
+                <h3>Technical Writer</h3>
+                <p>
+                    Creates documentation, tutorials, and guides that explain
+                    complex technical topics to users.
+                </p>
+            </article>
+
+            <!-- 21 -->
+            <article class="card career-card" data-category="creative">
+                <img src="assets/entrepreneur.jpg" alt="Entrepreneur">
+                <h3>Entrepreneur / Startup Founder</h3>
+                <p>
+                    Identifies problems, builds products or services, and leads
+                    teams to create impact and business value.
+                </p>
+            </article>
+        </div>
+    </section>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-bottom">
+        <span>© 2025 SENSAI – Career Path Library</span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
